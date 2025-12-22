@@ -1,0 +1,162 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Basis */
+body {
+  font-family: "Poly", serif;
+  background-color: #e9e9e9;
+  color: #898a84; /* brødtekst */
+}
+
+/* ---------HEADER---------*/
+.site-header {
+  background-color: #f2f2f2;
+  padding: 20px 0;
+}
+
+.nav {
+  max-width: 1200px;
+  margin: 0 auto;
+  background-color: #ffffff;
+  display: flex;
+  align-items: center;
+  padding: 15px 30px;
+  border-radius: 2px;
+}
+
+/* Logo */
+.logo {
+  font-family: "Poppins", sans-serif;
+  font-weight: 300;
+  font-size: 16px;
+  letter-spacing: 0.12em;
+  color: #000000;
+  margin-right: auto;
+}
+
+/* Navigation (desktop default) */
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+  align-items: center;
+}
+
+.nav-links a {
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  color: #554129;
+  text-decoration: none;
+}
+
+.nav-links a:hover {
+  text-decoration: underline;
+}
+
+/* Burger knap */
+.burger {
+  display: none; /* skjult på desktop */
+  background: transparent;
+  border: 0;
+  cursor: pointer;
+  padding: 8px;
+  margin-left: auto; /* helt til højre */
+}
+
+.burger span {
+  display: block;
+  width: 30px;
+  height: 2px;
+  background: #554129;
+  margin: 7px 0;
+}
+
+/* ---------MOBIL--------- */
+@media (max-width: 768px) {
+  .nav {
+    position: relative;
+    padding: 12px 20px; /* lidt mere mobil-agtigt */
+  }
+
+  /* Skjul desktop-menu */
+  .nav-links {
+    display: none;
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: calc(100% + 10px);
+    background: #ffffff;
+    padding: 15px 20px;
+    border-radius: 2px;
+    flex-direction: column;
+    gap: 15px;
+    z-index: 10;
+  }
+
+  /* Når den er åben */
+  .nav-links.open {
+    display: flex;
+  }
+
+  /* Vis burger på mobil */
+  .burger {
+    display: block;
+  }
+}
+
+/* Overskrifter */
+h1,
+h2,
+h3 {
+  font-family: "Poly", serif;
+  color: #000000;
+}
+
+/* Sektionstitler */
+.section-title {
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  color: #000000;
+}
+
+/* Brødtekst */
+p {
+  font-family: "Poly", serif;
+  color: #898a84;
+  line-height: 1.6;
+}
+
+/* Dekorativ tekst (Portfolio / årstal) */
+.hero-script,
+.year,
+.decorative {
+  font-family: "MonteCarlo", cursive;
+  color: #000000;
+}
+
+/* ---------FOOTER--------- */
+.site-footer {
+  background-color: #f6f3ee;
+  padding: 40px 0 20px;
+  text-align: center;
+}
+
+/* Footer grafik */
+.footer-image {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 0 auto 20px;
+}
+
+/* Footer tekst */
+.footer-text {
+  font-family: "Poppins", sans-serif;
+  font-size: 14px;
+  color: #554129;
+}
