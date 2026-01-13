@@ -1,0 +1,196 @@
+.portfolio {
+  padding: 0 0 40px;
+}
+
+.wrap {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+/* Media */
+.shot {
+  width: 100%;
+  display: block;
+}
+
+/* ================= INTRO ================= */
+.intro {
+  text-align: center;
+  padding-top: 80px;
+  padding-bottom: 50px;
+}
+
+.title {
+  font-family: "Poly", serif;
+  font-size: 34px;
+  letter-spacing: 1px;
+  color: #3c2f26;
+  margin: 0 0 10px;
+}
+
+.lead {
+  max-width: 80ch;
+  margin: 0 auto;
+  font-size: 14px;
+  line-height: 1.85;
+  color: #898a84;
+}
+
+/* ================= TEKST ================= */
+
+.text-pad {
+  padding-left: 56px;
+  padding-right: 56px;
+}
+
+.subTitle {
+  font-family: "Poly", serif;
+  font-size: 28px;
+  letter-spacing: 1px;
+  color: #3c2f26;
+  margin: 0 0 10px;
+  line-height: 1.1;
+}
+
+.p {
+  font-size: 13px;
+  line-height: 1.85;
+  color: #898a84;
+  margin: 0 0 12px;
+  max-width: 62ch;
+}
+
+/* Knap */
+.text-card .btn {
+  display: block;
+  width: fit-content;
+  margin: 18px auto 0;
+}
+
+/* ================= BILLEDER ================= */
+.big-shot {
+  max-width: 980px;
+  margin: 0 auto 60px;
+}
+
+.small-shot {
+  max-width: 420px;
+  margin: 0 auto;
+}
+
+/* ================= GRID (desktop ) ================= */
+.process-grid,
+.solution-grid {
+  max-width: 980px;
+  margin-left: auto;
+  margin-right: auto;
+  display: grid;
+  column-gap: 80px;
+  align-items: start;
+}
+
+.process-grid {
+  grid-template-columns: 380px 520px;
+  margin-top: 60px;
+  margin-bottom: 90px;
+}
+
+.solution {
+  margin-top: 45px;
+}
+
+.solution-grid {
+  grid-template-columns: 520px 380px;
+}
+
+/* Square billeder (desktop) */
+.square-shot {
+  width: 520px;
+  height: 520px;
+  object-fit: cover;
+  display: block;
+  margin: 0;
+  max-width: none;
+}
+
+.process-grid .img-card {
+  display: flex;
+  justify-content: flex-end;
+}
+
+.solution-grid .img-card {
+  display: flex;
+  justify-content: flex-start;
+}
+
+.process-grid .text-pad,
+.solution-grid .text-pad {
+  padding-left: 0;
+  padding-right: 0;
+}
+
+/* ================= MOBIL ================= */
+@media (max-width: 899px) {
+  .intro {
+    padding-top: 28px;
+    padding-bottom: 40px;
+  }
+
+  .title {
+    font-size: 28px;
+  }
+
+  /* PROCES */
+  .process-grid {
+    grid-template-columns: 1fr;
+    row-gap: 40px;
+    margin-top: 40px;
+    margin-bottom: 80px;
+  }
+  .process-grid .text-card,
+  .solution-grid .text-card {
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+  /* LØSNING */
+  .solution-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 34px;
+  }
+
+  .solution-grid .img-card {
+    order: 2;
+  }
+
+  .solution-grid .text-card {
+    order: 1;
+    text-align: center;
+  }
+
+  .process-grid .text-card {
+    text-align: center;
+  }
+
+  .text-card .btn {
+    margin: 20px auto 0;
+  }
+
+  .process-grid .img-card,
+  .solution-grid .img-card {
+    width: 100%;
+    justify-content: center;
+  }
+
+  /* Små billeder på mobil */
+  .process-grid .small-shot,
+  .solution-grid .small-shot {
+    width: 100%;
+    max-width: 520px;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto;
+  }
+}

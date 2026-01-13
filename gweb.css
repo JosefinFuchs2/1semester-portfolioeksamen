@@ -1,0 +1,184 @@
+.gweb {
+  padding: 0 0 40px;
+}
+
+.wrap {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.wrap-wide {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 80px;
+}
+
+.shot {
+  width: 100%;
+  display: block;
+}
+
+/* INTRO */
+.intro {
+  text-align: center;
+  padding-top: 80px;
+  padding-bottom: 80px;
+}
+
+.title {
+  font-family: "Poly", serif;
+  font-size: 34px;
+  letter-spacing: 1px;
+  color: #3c2f26;
+  margin: 0 0 10px;
+}
+
+.lead {
+  max-width: 90ch;
+  margin: 0 auto;
+  font-size: 14px;
+  line-height: 1.85;
+  color: #898a84;
+}
+
+/* TEKST */
+.text-card {
+  padding: 0;
+}
+
+.text-pad {
+  padding-left: 56px;
+  padding-right: 56px;
+}
+
+.subTitle {
+  font-family: "Poly", serif;
+  font-size: 28px;
+  letter-spacing: 1px;
+  color: #3c2f26;
+  margin: 0 0 10px;
+  line-height: 1.1;
+}
+
+.p {
+  font-size: 13px;
+  line-height: 1.85;
+  color: #898a84;
+  margin: 0 0 12px;
+  max-width: 62ch;
+}
+
+/* KNAP */
+.text-card .btn {
+  display: block;
+  width: fit-content;
+  margin: 18px auto 0;
+}
+
+/* ===== TELEFON-billeer  ===== */
+.two-shots {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px;
+  align-items: start;
+  justify-items: center;
+  max-width: 720px;
+}
+
+/* Telefon-billeder samme str */
+.phone-shot {
+  width: 100%;
+  max-width: 300px;
+  height: auto;
+  object-fit: contain;
+}
+
+/* ===== PROCES ===== */
+.mid-grid {
+  display: grid;
+  grid-template-columns: 1fr 420px;
+  column-gap: 40px;
+  align-items: start;
+}
+
+/* ===== LØSNING OG LÆRING ===== */
+.bottom-grid {
+  display: grid;
+  grid-template-columns: 420px 1fr;
+  column-gap: 40px;
+  row-gap: 10px;
+  align-items: start;
+  margin-top: 120px;
+}
+
+@media (max-width: 899px) {
+  /* INTRO */
+  .intro {
+    padding-top: 60px;
+    padding-bottom: 40px;
+  }
+  .intro .lead {
+    margin-bottom: 34px;
+  }
+
+  .title {
+    font-size: 28px;
+  }
+
+  /* ===== MID (PROCES) ===== */
+  .mid-grid {
+    grid-template-columns: 1fr;
+    row-gap: 60px;
+  }
+
+  .mid-grid .two-shots {
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    max-width: 100%;
+  }
+
+  .mid-grid .text-card {
+    text-align: center;
+  }
+
+  /* ===== BUND (LØSNING & LÆRING) ===== */
+  .bottom-grid {
+    grid-template-columns: 1fr;
+    row-gap: 32px;
+  }
+
+  .bottom-grid .two-shots {
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    max-width: 100%;
+  }
+
+  .bottom-grid .text-card {
+    text-align: center;
+  }
+
+  /* CENTRER KNAPPER */
+  .text-card .btn {
+    margin: 20px auto 0;
+  }
+
+  /* TEKST-PADDING */
+  .text-pad {
+    padding-left: 24px;
+    padding-right: 24px;
+  }
+  /* ===== MOBIL: LØSNING & LÆRING ===== */
+  .bottom-grid {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .bottom-grid .two-shots {
+    order: -1;
+    margin-bottom: 8px;
+  }
+  .bottom-grid {
+    margin-top: 60px;
+  }
+}

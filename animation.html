@@ -3,58 +3,221 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Animation</title>
 
-    <!-- CSS -->
-    <link rel="stylesheet" href="generel.css" />
-    <link rel="stylesheet" href="animation.css" />
-
-    <!-- Google Fonts -->
-    <!-- Poppins -->
+    <!--  Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap"
       rel="stylesheet"
     />
-
-    <!-- Poly -->
     <link
       href="https://fonts.googleapis.com/css2?family=Poly&display=swap"
       rel="stylesheet"
     />
-
-    <!-- Monte Carlo -->
     <link
       href="https://fonts.googleapis.com/css2?family=MonteCarlo&display=swap"
       rel="stylesheet"
     />
 
-    <title>Portfolio eksamen</title>
+    <link rel="icon" href="favicon.ico" />
+    <link rel="stylesheet" href="generel.css" />
+    <link rel="stylesheet" href="animation.css" />
   </head>
 
   <body>
+    <!-- HEADER -->
     <header class="site-header">
-      <nav class="nav">
-        <div class="logo">JOSEFIN FILIPPA FUCHS</div>
+      <div class="header-inner">
+        <a href="index.html" class="logo">JOSEFIN FILIPPA FUCHS</a>
 
-        <ul class="nav-links">
-          <li><a href="index.html">Forside</a></li>
-          <li><a href="ommig.html">Om mig</a></li>
-          <li><a href="gweb.html">Grundl. web</a></li>
-          <li><a href="uxui.html">UX/UI</a></li>
-          <li><a href="animation.html">Animation</a></li>
-          <li><a href="gindhold.html">Grundl. indhold</a></li>
-          <li><a href="portfolio.html">Portfolio</a></li>
-        </ul>
+        <!-- Desktop menu -->
+        <nav class="nav-desktop">
+          <a href="ommig.html">Om mig</a>
+          <a href="gweb.html">Grundl. web</a>
+          <a href="uxui.html">UX/UI</a>
+          <a href="animation.html">Animation</a>
+          <a href="gindhold.html">Grundl. indhold</a>
+          <a href="portfolio.html">Portfolio</a>
+        </nav>
+
+        <!-- Dark mode knap -->
+        <button type="button" id="themeToggle" class="theme-toggle">
+          Dark mode
+        </button>
+
+        <!-- Burger (mobil) -->
+        <button
+          class="burger"
+          aria-label="Åbn menu"
+          aria-expanded="false"
+          aria-controls="nav-mobile"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+
+      <!-- Mobil menu -->
+      <nav class="nav-mobile" id="nav-mobile">
+        <a href="ommig.html">Om mig</a>
+        <a href="gweb.html">Grundl. web</a>
+        <a href="uxui.html">UX/UI</a>
+        <a href="animation.html">Animation</a>
+        <a href="gindhold.html">Grundl. indhold</a>
+        <a href="portfolio.html">Portfolio</a>
       </nav>
     </header>
 
+    <main class="animation">
+      <!-- HERO -->
+      <section class="hero-full">
+        <video
+          class="shot hero-shot hero-video"
+          muted
+          loop
+          playsinline
+          preload="metadata"
+          poster="img/5/hero5.webp"
+        >
+          <source src="video/animahero.mp4" type="video/mp4" />
+        </video>
+
+        <button class="video-toggle" type="button">Afspil</button>
+      </section>
+
+      <!-- INTRO -->
+      <section class="section intro">
+        <div class="wrap">
+          <h1 class="title">BRUGERGRÆNSEFLADEUDVIKLING</h1>
+          <p class="lead">
+            I dette tema arbejdede jeg med udvikling af brugergrænseflader ved
+            hjælp af HTML, CSS og JavaScript. Jeg lærte at designe og
+            implementere UI-elementer, arbejde med vektorgrafik og skabe
+            interaktive funktioner. Derudover arbejdede jeg med visuelle
+            koncepter, typografi, farver og dokumentation af designprocessen.
+          </p>
+        </div>
+      </section>
+
+      <!-- THUMBNAILS? (4 små billeder) -->
+      <section class="section">
+        <div class="wrap">
+          <div class="thumbs">
+            <img class="thumb" src="img/5/anima1.webp" alt="Anima 1" />
+            <img class="thumb" src="img/5/anima2.webp" alt="Anima 2" />
+            <img class="thumb" src="img/5/anima3.webp" alt="Anima 3" />
+            <img class="thumb" src="img/5/anima4.webp" alt="Anima 4" />
+          </div>
+        </div>
+      </section>
+
+      <!-- PROCES -->
+      <section class="section">
+        <div class="wrap wrap-wide process-grid">
+          <div class="media-card">
+            <img
+              class="shot process-shot"
+              src="img/5/anima5.webp"
+              alt="Proces screenshot"
+            />
+          </div>
+
+          <div class="text-card process-text">
+            <h2 class="subTitle">PROCES</h2>
+
+            <p class="p">
+              I dette tema arbejdede jeg med udvikling af brugergrænseflader ved
+              hjælp af HTML, CSS, JavaScript og Adobe Illustrator. Processen
+              startede med idéudvikling og skitsering af UI-elementer samt
+              udvikling af et visuelt koncept.
+            </p>
+
+            <p class="p">
+              Jeg arbejdede med vektorgrafik i Illustrator og anvendte
+              moodboards og style tiles til at fastlægge farver, typografi og
+              formgivning.
+            </p>
+            <p class="p">
+              Herefter arbejdede jeg med implementering af UI-elementer og
+              funktionalitet ved hjælp af CSS og JavaScript, herunder
+              interaktioner, transitions og simple animationer.
+            </p>
+
+            <a
+              class="btn"
+              href="https://www.figma.com/design/kTqNWk46sUUXFjtozreCWA/Emergency-site?node-id=1-2386&t=OqUp0S65orksjJ6G-1"
+              target="_blank"
+              rel="noopener"
+            >
+              Figma
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- LØSNING & LÆRING  -->
+      <section class="section solution-section">
+        <div class="wrap wrap-wide solution-grid">
+          <div class="text-card solution-text">
+            <h2 class="subTitle">
+              LØSNING &amp;<br />
+              LÆRING
+            </h2>
+
+            <p class="p">
+              Den færdige løsning indeholder interaktive UI-elementer og
+              funktionalitet, der understøtter brugeroplevelsen og gør
+              interaktionen med siden mere intuitiv. Animationer og bevægelser
+              er anvendt med omtanke, så de bidrager til forståelsen af
+              indholdet og guider brugeren uden at virke forstyrrende.
+            </p>
+
+            <p class="p">
+              Gennem arbejdet med temaet har jeg opnået en større forståelse for
+              samspillet mellem design og funktionalitet. Jeg har fået erfaring
+              med at omsætte visuelle koncepter til fungerende digitale
+              elementer og lært, hvordan tekniske løsninger kan understøtte det
+              visuelle udtryk.
+            </p>
+
+            <p class="p">
+              Derudover har jeg lært at arbejde mere struktureret med JavaScript
+              og fået en bedre forståelse for, hvordan animation og interaktion
+              kan bruges som funktionelle elementer i brugergrænseflader. Temaet
+              har givet mig større sikkerhed i at kombinere design og kode i én
+              samlet løsning.
+            </p>
+
+            <a
+              class="btn"
+              href="https://josefinfuchs2.github.io/emergency-main/"
+              target="_blank"
+              rel="noopener"
+            >
+              Se færdig løsning
+            </a>
+          </div>
+
+          <div class="media-card">
+            <img
+              class="shot solution-shot"
+              src="img/5/anima6.webp"
+              alt="Færdig løsning screenshot"
+            />
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
     <footer class="site-footer">
-      <img
-        src="footer.webp"
-        alt="Illustration til footer"
-        class="footer-image"
-      />
+      <img src="footer.webp" alt="Illustreret footer" class="footer-image" />
+      <p>Portfolio af Josefin Filippa Fuchs</p>
     </footer>
+
+    <script src="generel.js"></script>
   </body>
 </html>

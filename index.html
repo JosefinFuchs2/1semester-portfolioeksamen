@@ -3,80 +3,126 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Forside</title>
 
-    <!-- CSS -->
-    <link rel="stylesheet" href="generel.css" />
-    <link rel="stylesheet" href="animation.css" />
-
-    <!-- Google Fonts -->
-    <!-- Poppins -->
+    <!--  Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
     <link
       href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400&display=swap"
       rel="stylesheet"
     />
 
-    <!-- Poly -->
     <link
       href="https://fonts.googleapis.com/css2?family=Poly&display=swap"
       rel="stylesheet"
     />
 
-    <!-- Monte Carlo -->
     <link
       href="https://fonts.googleapis.com/css2?family=MonteCarlo&display=swap"
       rel="stylesheet"
     />
 
-    <title>Portfolio eksamen</title>
+    <link rel="icon" href="favicon.ico" />
+    <link rel="stylesheet" href="generel.css" />
+    <link rel="stylesheet" href="index.css" />
   </head>
 
   <body>
+    <!-- HEADER -->
     <header class="site-header">
-      <nav class="nav">
-        <div class="logo">JOSEFIN FILIPPA FUCHS</div>
+      <div class="header-inner">
+        <a href="index.html" class="logo">JOSEFIN FILIPPA FUCHS</a>
 
-        <!-- Burger (kun mobil) -->
-        <button class="burger" aria-label="Åbn menu" aria-expanded="false">
+        <!-- Desktop menu -->
+        <nav class="nav-desktop">
+          <a href="ommig.html">Om mig</a>
+          <a href="gweb.html">Grundl. web</a>
+          <a href="uxui.html">UX/UI</a>
+          <a href="animation.html">Animation</a>
+          <a href="gindhold.html">Grundl. indhold</a>
+          <a href="portfolio.html">Portfolio</a>
+        </nav>
+
+        <!-- Dark mode knap -->
+        <button type="button" id="themeToggle" class="theme-toggle">
+          Dark mode
+        </button>
+
+        <!-- Burger (mobil) -->
+        <button
+          class="burger"
+          aria-label="Åbn menu"
+          class="burger"
+          aria-label="Åbn menu"
+          aria-expanded="false"
+          aria-controls="nav-mobile"
+        >
           <span></span>
           <span></span>
           <span></span>
         </button>
+      </div>
 
-        <ul class="nav-links">
-          <li><a href="index.html">Forside</a></li>
-          <li><a href="ommig.html">Om mig</a></li>
-          <li><a href="gweb.html">Grundl. web</a></li>
-          <li><a href="uxui.html">UX/UI</a></li>
-          <li><a href="animation.html">Animation</a></li>
-          <li><a href="gindhold.html">Grundl. indhold</a></li>
-          <li><a href="portfolio.html">Portfolio</a></li>
-        </ul>
+      <!-- Mobil menu -->
+      <nav class="nav-mobile" id="nav-mobile">
+        <a href="ommig.html">Om mig</a>
+        <a href="gweb.html">Grundl. web</a>
+        <a href="uxui.html">UX/UI</a>
+        <a href="animation.html">Animation</a>
+        <a href="gindhold.html">Grundl. indhold</a>
+        <a href="portfolio.html">Portfolio</a>
       </nav>
     </header>
 
-    <!-- (Her kan du have dit indhold) -->
+    <main class="index">
+      <!-- HERO -->
+      <section class="hero">
+        <h1 class="hero-top">VELKOMMEN TIL MIT</h1>
+
+        <div class="hero-script-row">
+          <span class="hero-script">Portfolio</span>
+          <span class="hero-year">2025</span>
+        </div>
+
+        <div class="hero-info">
+          <p class="hero-info-left">EFTERÅR 2025<br />PORTFOLIO - EKSAMEN</p>
+          <p class="hero-info-mid">( JOSEFIN FILIPPA FUCHS )</p>
+          <p class="hero-info-right">1. SEMESTER</p>
+        </div>
+      </section>
+
+      <!-- STORT BILLEDE -->
+      <img
+        class="hero-img"
+        src="img/1/forside.webp"
+        alt="Stemningsbillede til forside"
+        fetchpriority="high"
+      />
+
+      <!-- VELKOMMEN  -->
+      <section class="welcome">
+        <h2 class="welcome-title">VELKOMMEN</h2>
+        <p class="welcome-sub">TIL MIT PORTFOLIO</p>
+
+        <p class="welcome-text">
+          Her er mit portfolio fra første semester på multimediedesign. Her
+          præsenterer og forklarer jeg kort hvert forløb, jeg har arbejdet med i
+          løbet af semesteret, samt de tanker og processer, der ligger bag. Du
+          finder også links til mine endelige opgaver, hvor jeg har samlet
+          resultaterne af mit arbejde. God fornøjelse!
+        </p>
+
+        <a class="btn" href="ommig.html">OM MIG</a>
+      </section>
+    </main>
 
     <footer class="site-footer">
-      <img
-        src="footer.webp"
-        alt="Illustrationer i footer"
-        class="footer-image"
-      />
+      <img src="footer.webp" alt="Illustreret footer" class="footer-image" />
+      <p>Portfolio af Josefin Filippa Fuchs</p>
     </footer>
 
-    <!-- JS til burger -->
-    <script>
-      const burger = document.querySelector(".burger");
-      const navLinks = document.querySelector(".nav-links");
-
-      burger.addEventListener("click", () => {
-        navLinks.classList.toggle("open");
-
-        const isOpen = navLinks.classList.contains("open");
-        burger.setAttribute("aria-expanded", isOpen ? "true" : "false");
-      });
-    </script>
+    <script src="generel.js"></script>
   </body>
 </html>

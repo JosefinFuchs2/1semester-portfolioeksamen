@@ -3,58 +3,214 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Grundlæggende web</title>
 
-    <!-- CSS -->
-    <link rel="stylesheet" href="generel.css" />
-    <link rel="stylesheet" href="animation.css" />
-
-    <!-- Google Fonts -->
-    <!-- Poppins -->
+    <!--  Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap"
       rel="stylesheet"
     />
-
-    <!-- Poly -->
     <link
       href="https://fonts.googleapis.com/css2?family=Poly&display=swap"
       rel="stylesheet"
     />
-
-    <!-- Monte Carlo -->
     <link
       href="https://fonts.googleapis.com/css2?family=MonteCarlo&display=swap"
       rel="stylesheet"
     />
 
-    <title>Portfolio eksamen</title>
+    <link rel="icon" href="favicon.ico" />
+    <link rel="stylesheet" href="generel.css" />
+    <link rel="stylesheet" href="gweb.css" />
   </head>
 
   <body>
+    <!-- HEADER -->
     <header class="site-header">
-      <nav class="nav">
-        <div class="logo">JOSEFIN FILIPPA FUCHS</div>
+      <div class="header-inner">
+        <a href="index.html" class="logo">JOSEFIN FILIPPA FUCHS</a>
 
-        <ul class="nav-links">
-          <li><a href="index.html">Forside</a></li>
-          <li><a href="ommig.html">Om mig</a></li>
-          <li><a href="gweb.html">Grundl. web</a></li>
-          <li><a href="uxui.html">UX/UI</a></li>
-          <li><a href="animation.html">Animation</a></li>
-          <li><a href="gindhold.html">Grundl. indhold</a></li>
-          <li><a href="portfolio.html">Portfolio</a></li>
-        </ul>
+        <!-- Desktop menu -->
+        <nav class="nav-desktop">
+          <a href="ommig.html">Om mig</a>
+          <a href="gweb.html">Grundl. web</a>
+          <a href="uxui.html">UX/UI</a>
+          <a href="animation.html">Animation</a>
+          <a href="gindhold.html">Grundl. indhold</a>
+          <a href="portfolio.html">Portfolio</a>
+        </nav>
+
+        <!-- Dark mode knap -->
+        <button type="button" id="themeToggle" class="theme-toggle">
+          Dark mode
+        </button>
+
+        <!-- Burger (mobil) -->
+        <button
+          class="burger"
+          aria-label="Åbn menu"
+          aria-expanded="false"
+          aria-controls="nav-mobile"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+
+      <!-- Mobil menu -->
+      <nav class="nav-mobile" id="nav-mobile">
+        <a href="ommig.html">Om mig</a>
+        <a href="gweb.html">Grundl. web</a>
+        <a href="uxui.html">UX/UI</a>
+        <a href="animation.html">Animation</a>
+        <a href="gindhold.html">Grundl. indhold</a>
+        <a href="portfolio.html">Portfolio</a>
       </nav>
     </header>
 
+    <main class="gweb">
+      <!-- HERO -->
+      <section class="hero-full">
+        <video
+          class="shot hero-shot hero-video"
+          muted
+          loop
+          playsinline
+          preload="metadata"
+          poster="img/3/hero3.webp"
+        >
+          <source src="video/gwebhero.mp4" type="video/mp4" />
+        </video>
+
+        <button class="video-toggle" type="button">Afspil</button>
+      </section>
+
+      <!-- INTRO -->
+      <section class="section intro">
+        <div class="wrap">
+          <h1 class="title">GRUNDLÆGGENDE WEB</h1>
+          <p class="lead">
+            I dette tema arbejdede jeg med opbygning af websites ved hjælp af
+            HTML og CSS. Jeg lærte grundlæggende principper for responsivt
+            webdesign, strukturering af indhold og brug af designkonventioner.
+            Derudover arbejdede jeg med Figma, billedbehandling, semantisk
+            markup og mobile-first design, hvilket gav et solidt fundament for
+            videre arbejde med webudvikling.
+          </p>
+        </div>
+      </section>
+
+      <!-- PROCES  -->
+      <section class="section">
+        <div class="wrap wrap-wide mid-grid">
+          <div class="two-shots">
+            <img
+              class="shot phone-shot"
+              src="img/3/gweb1.webp"
+              alt="Screenshot: gweb 1"
+            />
+            <img
+              class="shot phone-shot"
+              src="img/3/gweb2.webp"
+              alt="Screenshot: gweb 2"
+            />
+          </div>
+
+          <div class="text-card text-pad">
+            <h2 class="subTitle">PROCES</h2>
+
+            <p class="p">
+              I dette tema arbejdede jeg med opbygning af websites ved hjælp af
+              HTML og CSS. Processen startede med at sætte mig ind i
+              grundlæggende designprincipper og webkonventioner, herunder
+              struktur, hierarki og responsivt design. Jeg arbejdede med
+              wireframes og layout i Figma, som dannede grundlag for opbygningen
+              af sitet.
+            </p>
+
+            <p class="p">
+              Herefter arbejdede jeg med semantisk HTML, CSS grid og flexbox
+              samt en mobile-first tilgang. Undervejs testede og justerede jeg
+              layoutet, så siden fungerede på forskellige skærmstørrelser og
+              havde en tydelig navigation.
+            </p>
+
+            <a
+              class="btn"
+              href="https://www.figma.com/design/8Q76FQiGSdDRKb2FwIvMl8/GRUNDL%C3%86GGENDE-WEB?node-id=0-1&t=ZU1zZiczcPq9Ec3q-1"
+              target="_blank"
+              rel="noopener"
+              >Figma</a
+            >
+          </div>
+        </div>
+      </section>
+
+      <!-- LØSNING & LÆRING -->
+      <section class="section">
+        <div class="wrap wrap-wide bottom-grid">
+          <div class="text-card text-pad">
+            <h2 class="subTitle">
+              LØSNING &amp;<br />
+              LÆRING
+            </h2>
+
+            <p class="p">
+              Den færdige løsning er et responsivt website, der fungerer på både
+              mobil og desktop og er opbygget med fokus på struktur og
+              overskuelighed. Layoutet er udviklet med en mobile-first tilgang,
+              så indholdet tilpasses forskellige skærmstørrelser.
+            </p>
+
+            <p class="p">
+              Gennem temaet har jeg opnået en grundlæggende forståelse for,
+              hvordan websites struktureres og opbygges ved hjælp af HTML og
+              CSS. Jeg har lært at arbejde mere systematisk med kode og fået
+              indsigt i vigtigheden af semantisk markup og en klar opbygning af
+              indhold.
+            </p>
+
+            <p class="p">
+              Derudover har jeg fået en bedre forståelse for, hvordan designvalg
+              og kode hænger sammen i udviklingen af digitale løsninger, og
+              hvordan små justeringer i layout og struktur kan have stor
+              betydning for brugeroplevelsen.
+            </p>
+
+            <a
+              class="btn"
+              href="https://josefinfuchs2.github.io/studiestartstest/"
+              target="_blank"
+              rel="noopener"
+              >Se færdig løsning</a
+            >
+          </div>
+
+          <div class="two-shots">
+            <img
+              class="shot phone-shot"
+              src="img/3/gweb3.webp"
+              alt="Screenshot: gweb3"
+            />
+            <img
+              class="shot phone-shot"
+              src="img/3/gweb4.webp"
+              alt="Screenshot: gweb4"
+            />
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
     <footer class="site-footer">
-      <img
-        src="footer.webp"
-        alt="Illustration til footer"
-        class="footer-image"
-      />
+      <img src="footer.webp" alt="Illustreret footer" class="footer-image" />
+      <p>Portfolio af Josefin Filippa Fuchs</p>
     </footer>
+
+    <script src="generel.js"></script>
   </body>
 </html>

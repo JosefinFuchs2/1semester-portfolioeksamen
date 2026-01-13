@@ -3,58 +3,229 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Grundlæggende indhold</title>
 
-    <!-- CSS -->
-    <link rel="stylesheet" href="generel.css" />
-    <link rel="stylesheet" href="animation.css" />
-
-    <!-- Google Fonts -->
-    <!-- Poppins -->
+    <!--  Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap"
       rel="stylesheet"
     />
-
-    <!-- Poly -->
     <link
       href="https://fonts.googleapis.com/css2?family=Poly&display=swap"
       rel="stylesheet"
     />
-
-    <!-- Monte Carlo -->
     <link
       href="https://fonts.googleapis.com/css2?family=MonteCarlo&display=swap"
       rel="stylesheet"
     />
 
-    <title>Portfolio eksamen</title>
+    <link rel="icon" href="favicon.ico" />
+    <link rel="stylesheet" href="generel.css" />
+    <link rel="stylesheet" href="gindhold.css" />
   </head>
 
   <body>
+    <!-- HEADER -->
     <header class="site-header">
-      <nav class="nav">
-        <div class="logo">JOSEFIN FILIPPA FUCHS</div>
+      <div class="header-inner">
+        <a href="index.html" class="logo">JOSEFIN FILIPPA FUCHS</a>
 
-        <ul class="nav-links">
-          <li><a href="index.html">Forside</a></li>
-          <li><a href="ommig.html">Om mig</a></li>
-          <li><a href="gweb.html">Grundl. web</a></li>
-          <li><a href="uxui.html">UX/UI</a></li>
-          <li><a href="animation.html">Animation</a></li>
-          <li><a href="gindhold.html">Grundl. indhold</a></li>
-          <li><a href="portfolio.html">Portfolio</a></li>
-        </ul>
+        <!-- Desktop menu -->
+        <nav class="nav-desktop">
+          <a href="ommig.html">Om mig</a>
+          <a href="gweb.html">Grundl. web</a>
+          <a href="uxui.html">UX/UI</a>
+          <a href="animation.html">Animation</a>
+          <a href="gindhold.html">Grundl. indhold</a>
+          <a href="portfolio.html">Portfolio</a>
+        </nav>
+
+        <!-- Dark mode knap -->
+        <button type="button" id="themeToggle" class="theme-toggle">
+          Dark mode
+        </button>
+
+        <!-- Burger (mobil) -->
+        <button
+          class="burger"
+          aria-label="Åbn menu"
+          aria-expanded="false"
+          aria-controls="nav-mobile"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+
+      <!-- Mobil menu -->
+      <nav class="nav-mobile" id="nav-mobile">
+        <a href="ommig.html">Om mig</a>
+        <a href="gweb.html">Grundl. web</a>
+        <a href="uxui.html">UX/UI</a>
+        <a href="animation.html">Animation</a>
+        <a href="gindhold.html">Grundl. indhold</a>
+        <a href="portfolio.html">Portfolio</a>
       </nav>
     </header>
 
+    <main class="gindhold">
+      <!-- HERO -->
+      <section class="hero-full">
+        <video
+          class="shot hero-shot hero-video"
+          muted
+          loop
+          playsinline
+          preload="metadata"
+          poster="img/6/hero6.webp"
+        >
+          <source src="video/gindholdhero.mp4" type="video/mp4" />
+        </video>
+
+        <button class="video-toggle" type="button">Afspil</button>
+      </section>
+
+      <!-- INTRO -->
+      <section class="section intro">
+        <div class="wrap">
+          <h1 class="title">GRUNDLÆGGENDE INDHOLD</h1>
+          <p class="lead">
+            I dette tema arbejdede jeg med grundlæggende indholdsproduktion med
+            fokus på hele processen fra idéudvikling og planlægning til færdigt
+            digitalt indhold. Jeg producerede fotos, video og animationer samt
+            arbejdede med målgruppeforståelse, brugertest og visuel stil. Temaet
+            afsluttedes med et redesign af en virksomheds hjemmeside med fokus
+            på sammenhæng, funktionalitet og brugeroplevelse.
+          </p>
+        </div>
+      </section>
+
+      <div class="intro-media">
+        <img
+          class="shot intro-shot"
+          src="img/6/gindhold1.webp"
+          alt="Styletile"
+        />
+      </div>
+
+      <!-- PROCES -->
+      <section class="section">
+        <div class="wrap wrap-wide process-grid">
+          <div class="media-card">
+            <img
+              class="shot process-shot"
+              src="img/6/gindhold1.webp"
+              alt="Proces billede"
+            />
+          </div>
+
+          <div class="text-card process-text">
+            <h2 class="subTitle">PROCES</h2>
+
+            <p class="p">
+              I dette tema deltog jeg ikke i selve videoproduktionen på grund af
+              en hjernerystelse, men jeg var aktiv i resten af processen.
+              Undervejs har jeg selv afprøvet at lave en vinterfortælling
+              sideløbende med eksamensarbejdet.
+            </p>
+
+            <p class="p">
+              Vi startede med idéudvikling gennem mindmaps og moodboards for at
+              fastlægge sidens visuelle stil. Den overordnede stil var i høj
+              grad allerede fastlagt ud fra den originale hjemmeside, som var
+              inspireret af japansk æstetik.
+            </p>
+
+            <p class="p">
+              Herefter arbejdede vi med flere idéer og udviklede wireframes,
+              inden vi valgte den løsning, der passede bedst til opgaven og
+              frisørsalonens visuelle identitet. Denne løsning blev
+              videreudviklet til en endelig prototype, som dannede grundlag for
+              kodningen af siden.
+            </p>
+
+            <a
+              class="btn"
+              href="https://www.figma.com/design/7HtrECYmD8J2znBiEjlbpQ/Wierframes?node-id=0-1&t=nWOi1ljluVmDp82M-1"
+              target="_blank"
+              rel="noopener"
+            >
+              Figma
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4 små billeder -->
+      <section class="section thumbs-section">
+        <div class="wrap wrap-wide">
+          <div class="thumbs">
+            <img class="thumb" src="img/6/gindhold2.webp" alt="gindhold2" />
+            <img class="thumb" src="img/6/gindhold3.webp" alt="gindhold3" />
+            <img class="thumb" src="img/6/gindhold4.webp" alt="gindhold4" />
+            <img class="thumb" src="img/6/gindhold5.webp" alt="gindhold5" />
+          </div>
+        </div>
+      </section>
+
+      <!-- LØSNING & LÆRING  -->
+      <section class="section solution-section">
+        <div class="wrap wrap-wide solution-grid">
+          <div class="text-card solution-text">
+            <h2 class="subTitle">
+              LØSNING &amp;<br />
+              LÆRING
+            </h2>
+
+            <p class="p">
+              Den færdige løsning er et redesign af virksomhedens hjemmeside med
+              fokus på sammenhæng mellem indhold, layout og brugeroplevelse.
+              Gennem arbejdet med temaet har jeg opnået en større forståelse
+              for, hvordan indhold kan planlægges og formidles digitalt, og
+              hvordan visuelle valg understøtter et klart og sammenhængende
+              udtryk.
+            </p>
+
+            <p class="p">
+              Derudover har jeg fået erfaring med gruppearbejde og lært, hvordan
+              man samarbejder konstruktivt, også når der er forskellige
+              holdninger og idéer i spil. Jeg har lært at arbejde mere
+              struktureret gennem hele processen fra idé til færdigt produkt og
+              har fået erfaring med at implementere design og indhold til en
+              funktionel digital løsning ved hjælp af de metoder, jeg har lært
+              på studiet.
+            </p>
+
+            <a
+              class="btn"
+              href="https://sakufuu.github.io/sakufuu/index.html"
+              target="_blank"
+              rel="noopener"
+            >
+              Se færdig løsning
+            </a>
+          </div>
+
+          <div class="media-card">
+            <img
+              class="shot solution-shot"
+              src="img/6/gindhold6.webp"
+              alt="Færdig løsning"
+            />
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
     <footer class="site-footer">
-      <img
-        src="footer.webp"
-        alt="Illustration til footer"
-        class="footer-image"
-      />
+      <img src="footer.webp" alt="Illustreret footer" class="footer-image" />
+      <p>Portfolio af Josefin Filippa Fuchs</p>
     </footer>
+
+    <script src="generel.js"></script>
   </body>
 </html>

@@ -3,58 +3,199 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>UX / UI</title>
 
-    <!-- CSS -->
-    <link rel="stylesheet" href="generel.css" />
-    <link rel="stylesheet" href="animation.css" />
-
-    <!-- Google Fonts -->
-    <!-- Poppins -->
+    <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap"
       rel="stylesheet"
     />
-
-    <!-- Poly -->
     <link
       href="https://fonts.googleapis.com/css2?family=Poly&display=swap"
       rel="stylesheet"
     />
 
-    <!-- Monte Carlo -->
-    <link
-      href="https://fonts.googleapis.com/css2?family=MonteCarlo&display=swap"
-      rel="stylesheet"
-    />
-
-    <title>Portfolio eksamen</title>
+    <link rel="stylesheet" href="generel.css" />
+    <link rel="stylesheet" href="uxui.css" />
   </head>
 
   <body>
+    <!-- HEADER -->
     <header class="site-header">
-      <nav class="nav">
-        <div class="logo">JOSEFIN FILIPPA FUCHS</div>
+      <div class="header-inner">
+        <a href="index.html" class="logo">JOSEFIN FILIPPA FUCHS</a>
 
-        <ul class="nav-links">
-          <li><a href="index.html">Forside</a></li>
-          <li><a href="ommig.html">Om mig</a></li>
-          <li><a href="gweb.html">Grundl. web</a></li>
-          <li><a href="uxui.html">UX/UI</a></li>
-          <li><a href="animation.html">Animation</a></li>
-          <li><a href="gindhold.html">Grundl. indhold</a></li>
-          <li><a href="portfolio.html">Portfolio</a></li>
-        </ul>
+        <!-- Desktop menu -->
+        <nav class="nav-desktop">
+          <a href="ommig.html">Om mig</a>
+          <a href="gweb.html">Grundl. web</a>
+          <a href="uxui.html">UX/UI</a>
+          <a href="animation.html">Animation</a>
+          <a href="gindhold.html">Grundl. indhold</a>
+          <a href="portfolio.html">Portfolio</a>
+        </nav>
+
+        <!-- Dark mode knap -->
+        <button type="button" id="themeToggle" class="theme-toggle">
+          Dark mode
+        </button>
+
+        <!-- Burger (mobil) -->
+        <button
+          class="burger"
+          aria-label="Åbn menu"
+          aria-expanded="false"
+          aria-controls="nav-mobile"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+
+      <!-- Mobil menu -->
+      <nav class="nav-mobile" id="nav-mobile">
+        <a href="ommig.html">Om mig</a>
+        <a href="gweb.html">Grundl. web</a>
+        <a href="uxui.html">UX/UI</a>
+        <a href="animation.html">Animation</a>
+        <a href="gindhold.html">Grundl. indhold</a>
+        <a href="portfolio.html">Portfolio</a>
       </nav>
     </header>
 
+    <main class="uxui-page">
+      <!-- HERO -->
+      <section class="hero-full">
+        <video
+          class="shot hero-shot hero-video"
+          autoplay
+          muted
+          loop
+          playsinline
+          preload="metadata"
+          poster="img/4/hero4.webp"
+          fetchpriority="high"
+        >
+          <source src="video/uxuihero.mp4" type="video/mp4" />
+        </video>
+        <button class="video-toggle" type="button">Afspil</button>
+      </section>
+
+      <!-- INTRO -->
+      <section class="uxui-intro">
+        <h1 class="uxui-title">UX/UI</h1>
+        <p class="uxui-text">
+          I dette tema arbejdede jeg med brugeroplevelse og
+          brugergrænsefladedesign ved hjælp af research, idéudvikling og test.
+          Jeg lærte at omsætte idéer til wireframes og prototyper, og bruge
+          feedback til at forbedre løsningen. Gennem forløbet fik jeg også mere
+          erfaring med samspillet mellem brugere, design og funktionalitet i
+          digitale løsninger.
+        </p>
+
+        <!-- 4 små kort under teksten -->
+        <div class="uxui-cardgrid">
+          <article class="uxui-card">
+            <img src="img/4/uxui1.webp" alt="UX/UI billede 1" />
+          </article>
+
+          <article class="uxui-card">
+            <img src="img/4/uxui2.webp" alt="UX/UI billede 2" />
+          </article>
+
+          <article class="uxui-card">
+            <img src="img/4/uxui3.webp" alt="UX/UI billede 3" />
+          </article>
+
+          <article class="uxui-card">
+            <img src="img/4/uxui4.webp" alt="UX/UI billede 4" />
+          </article>
+        </div>
+      </section>
+
+      <!-- PROCES -->
+      <section class="uxui-split">
+        <div class="uxui-split-img">
+          <img src="img/4/uxui5.webp" alt="Proces billede" />
+        </div>
+
+        <div class="uxui-split-text">
+          <h2>PROCES</h2>
+          <p>
+            I dette tema arbejdede jeg med brugeroplevelse og
+            brugergrænsefladedesign med fokus på research, idéudvikling og test.
+            Formålet var at udvikle en løsning, der tager udgangspunkt i
+            brugerens behov frem for egne antagelser.
+          </p>
+          <p>
+            Jeg startede med research og analyse for at opnå indsigt i
+            målgruppen og deres brugssituationer. På baggrund af den research
+            arbejdede jeg videre med idéudvikling gennem sketching og
+            moodboards, som hjalp med at visualisere forskellige
+            løsningsmuligheder.
+          </p>
+          <p>
+            Herefter udarbejdede jeg wireframes og prototyper i Figma, som
+            gjorde det muligt at teste struktur, navigation og flow.
+            Prototyperne blev anvendt til brugertests, herunder blandt andet
+            tænke-højt tests og 5-second tests, som gav værdifulde indsigter og
+            dannede grundlag for justeringer og forbedringer af designet.
+          </p>
+
+          <a
+            class="btn"
+            href="https://www.figma.com/design/D4mTOjwhwOEwdgvVdC9L6B/SOUNDFORM?node-id=53-2463&t=mWQYm0KDUGXz0wTH-1"
+            target="_blank"
+            rel="noopener"
+          >
+            Figma
+          </a>
+        </div>
+      </section>
+
+      <!-- LØSNING & LÆRING  -->
+      <section class="uxui-split uxui-split-reverse">
+        <div class="uxui-split-img">
+          <img src="img/4/uxui6.webp" alt="Løsning billede" />
+        </div>
+
+        <div class="uxui-split-text">
+          <h2>LØSNING &amp; LÆRING</h2>
+          <p>
+            Den færdige løsning er et emnesite, der er designet med udgangspunkt
+            i brugerindsigter og UX/UI-principper.
+          </p>
+          <p>
+            Gennem arbejdet med temaet har jeg fået en større forståelse for
+            brugercentreret design og vigtigheden af at basere designvalg på
+            research og test frem for antagelser.
+          </p>
+          <p>
+            Jeg har lært at dokumentere og formidle min proces og at arbejde
+            iterativt med design og brugeroplevelse.
+          </p>
+
+          <a
+            class="btn"
+            href="https://josefinfuchs2.github.io/emnesite/"
+            target="_blank"
+            rel="noopener"
+          >
+            Se færdig løsning
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
     <footer class="site-footer">
-      <img
-        src="footer.webp"
-        alt="Illustration til footer"
-        class="footer-image"
-      />
+      <img src="footer.webp" alt="Illustreret footer" class="footer-image" />
+      <p>Portfolio af Josefin Filippa Fuchs</p>
     </footer>
+
+    <script src="generel.js"></script>
   </body>
 </html>

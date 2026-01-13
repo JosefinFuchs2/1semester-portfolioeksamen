@@ -1,0 +1,141 @@
+.uxui-page {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 0 80px 80px;
+}
+
+/* INTRO */
+.uxui-intro {
+  text-align: center;
+  padding-top: 80px;
+  padding-bottom: 60px;
+}
+.uxui-title {
+  font-family: "Poly", serif;
+  font-size: 34px;
+  letter-spacing: 1px;
+  color: #3c2f26;
+  margin: 0 0 10px;
+}
+.uxui-text {
+  max-width: 90ch;
+  margin: 0 auto;
+  font-family: "Poppins", sans-serif;
+  font-size: 14px;
+  line-height: 1.85;
+  color: #898a84;
+}
+
+/* ================= DESKTOP ================= */
+.uxui-cardgrid {
+  margin: 60px auto 0;
+  max-width: 860px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 22px;
+}
+.uxui-card img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  display: block;
+}
+.uxui-card-caption {
+  margin: 10px 0 0;
+  text-align: center;
+  font-family: "Poppins", sans-serif;
+  font-size: 12px;
+  color: #898a84;
+  letter-spacing: 1px;
+}
+
+/* ================= SPLIT SEKTIONER ================= */
+.uxui-split {
+  margin-top: 70px;
+  display: grid;
+  grid-template-columns: 1fr 420px;
+  column-gap: 40px;
+  align-items: start;
+}
+.uxui-split-img img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  display: block;
+  max-height: 520px;
+}
+.uxui-split-text h2 {
+  font-family: "Poly", serif;
+  font-size: 28px;
+  letter-spacing: 1px;
+  color: #3c2f26;
+  margin: 0 0 10px;
+  line-height: 1.1;
+}
+.uxui-split-text p {
+  font-family: "Poppins", sans-serif;
+  font-size: 13px;
+  line-height: 1.85;
+  color: #898a84;
+  margin: 0 0 12px;
+  max-width: 62ch;
+}
+
+/* LØSNING & LÆRING */
+.uxui-split-reverse {
+  margin-top: 140px;
+  grid-template-columns: 420px 1fr;
+}
+.uxui-split-reverse .uxui-split-img {
+  order: 2;
+}
+.uxui-split-reverse .uxui-split-text {
+  order: 1;
+}
+
+/* ================= MOBIL ================= */
+@media (max-width: 899px) {
+  .uxui-page {
+    padding: 0 24px 60px;
+  }
+
+  .uxui-intro {
+    padding-top: 28px;
+    padding-bottom: 40px;
+  }
+  .uxui-title {
+    font-size: 28px;
+  }
+  .uxui-cardgrid {
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    max-width: 100%;
+    margin-top: 32px;
+  }
+  .uxui-split {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    margin-top: 40px;
+  }
+  .uxui-split-img img {
+    max-height: none;
+  }
+  .uxui-split-text {
+    order: 1;
+    text-align: center;
+  }
+  .uxui-split-img {
+    order: 2;
+  }
+  .uxui-split-text p {
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 90ch;
+  }
+  .uxui-split-text .btn {
+    display: block;
+    width: fit-content;
+    margin: 20px auto 0;
+  }
+}
